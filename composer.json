@@ -1,0 +1,9 @@
+{
+  "name": "tugas-php-session-3",
+  "description": "CRUD Data Mahasiswa dengan MVC dan Soft Delete",
+  "require": {
+    "php": ">=8.0",
+    "ext-pdo": "*",
+    "ext-pdo_pgsql": "*"
+  }
+}
