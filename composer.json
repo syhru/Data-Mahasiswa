@@ -1,5 +1,5 @@
 {
-  "name": "tugas-php-session-3",
+  "name": "student/tugas-php-session-3",
   "description": "CRUD Data Mahasiswa dengan MVC dan Soft Delete",
   "require": {
     "php": ">=8.0",
